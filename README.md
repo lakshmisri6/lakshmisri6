@@ -1,16 +1,19 @@
-## Hi there 👋
+Lakshmi Sri
+Computer Science Student , Aspiring Software Engineer ,Full-Stack Developer
 
-<!--
-**lakshmisri6/lakshmisri6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science undergraduate focused on building practical software solutions and continuously improving my problem-solving skills. My interests span software engineering, modern web development, artificial intelligence, and scalable application design.
 
-Here are some ideas to get you started:
+Currently, I am strengthening my foundations in Data Structures & Algorithms while developing real-world projects using modern technologies.
+Current Focus
+Data Structures & Algorithms,
+Java Development,
+Python Programming,
+Full-Stack Web Development,
+React & Next.js,
+AI-Assisted Development,
+Software Engineering Fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technology is most valuable when it transforms ideas into solutions that improve people's lives.
+Thanks for visiting my profile.
+
+Always learning, building, and growing.
